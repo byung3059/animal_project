@@ -1,0 +1,62 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-size: inherit;
+	font-weight: inherit;
+}
+
+ul,
+ol,
+dl {
+	list-style: none;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+body {
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 1.5;
+	font-family: "Pretendard";
+	color: var(--txt-01);
+	background: var(--white-color);
+	word-break: keep-all;
+}
+
+img {
+	max-width: 100%;
+	border: 0;
+	vertical-align: top;
+	object-fit: cover;
+}
+
+button {
+	font-size: 16px;
+	font-weight: 400;
+	font-family: "Pretendard";
+	line-height: 1;
+
+	cursor: pointer;
+	border: none;
+	border: 0;
+	background: transparent;
+}
+
+address,
+i,
+em {
+	font-style: normal;
+}
+
+.blind {
+	position: absolute;
+	clip: rect(0 0 0 0);
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+}

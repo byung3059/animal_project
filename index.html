@@ -1,0 +1,1295 @@
+<!doctype html>
+<html lang="ko">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>한국 동물보육원 연합회</title>
+		<meta name="description" content="한국 동물보육원 연합회" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="한국 동물보육원 연합회" />
+		<meta property="og:description" content="한국 동물보육원 연합회" />
+
+		<link rel="stylesheet" href="./css/reset.css" />
+		<link rel="stylesheet" href="./css/fonts.css" />
+		<link rel="stylesheet" href="./css/layout.css" />
+		<link rel="stylesheet" href="./lib/swiper/swiper-bundle.min.css" />
+		<link rel="stylesheet" href="./css/style.css" />
+
+		<script src="./lib/jquery/jquery-3.7.1.min.js"></script>
+		<script src="./lib/swiper/swiper-bundle.min.js"></script>
+		<script src="./lib/gsap/gsap.min.js"></script>
+		<script src="./lib/gsap/ScrollTrigger.min.js"></script>
+		<script src="./lib/gsap/ScrollToPlugin.min.js"></script>
+		<script src="./js/map_korea.js" defer></script>
+		<script src="./js/custom.js" defer></script>
+	</head>
+
+	<body>
+		<div id="wrap">
+			<!-- 헤더 S -->
+			<header id="hd">
+				<div class="inner">
+					<h1 class="logo">
+						<a href="./index.html">
+							<img src="./img/common/logo_p.png" alt="한국 동물보육원 연합회" />
+						</a>
+					</h1>
+
+					<nav id="gnb">
+						<ul class="depth1">
+							<li>
+								<a href="#" class="--lh">단체 소개</a>
+								<ul class="depth2">
+									<li><a href="#" class="--lh">시설 위치</a></li>
+									<li><a href="#" class="--lh">지부시설</a></li>
+									<li><a href="#" class="--lh">활동소식</a></li>
+									<li><a href="#" class="--lh">대외 협력 활동</a></li>
+									<li>
+										<a href="#" class="--lh">블루하트</a>
+										<ul class="depth3">
+											<li><a href="#" class="--lh">블루하트 안내</a></li>
+											<li><a href="#" class="--lh">상담 문의</a></li>
+											<li><a href="#" class="--lh">이벤트</a></li>
+										</ul>
+									</li>
+									<li><a href="#" class="--lh">고객센터</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#" class="--lh">입소·입양</a>
+								<ul class="depth2">
+									<li>
+										<a href="#" class="--lh">입소</a>
+										<ul class="depth3">
+											<li><a href="#" class="--lh">입소 안내</a></li>
+											<li><a href="#" class="--lh">방문상담 안내</a></li>
+											<li><a href="#" class="--lh">입소 신청</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="#" class="--lh">입양</a>
+										<ul class="depth3">
+											<li><a href="#" class="--lh">입양 동물</a></li>
+											<li><a href="#" class="--lh">양육비 지원동물</a></li>
+											<li><a href="#" class="--lh">입양가족</a></li>
+											<li><a href="#" class="--lh">입양가이드</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="#" class="--lh">동물식별번호 조회</a>
+										<ul class="depth3">
+											<li><a href="#" class="--lh">동물식별번호 안내</a></li>
+											<li><a href="#" class="--lh">조회하기</a></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<li>
+								<a href="#" class="--lh">동물출동</a>
+								<ul class="depth2">
+									<li><a href="#" class="--lh">동물 구조</a></li>
+									<li><a href="#" class="--lh">실종동물 탐정</a></li>
+									<li><a href="#" class="--lh">실종동물 제보</a></li>
+									<li><a href="#" class="--lh">동물 학대신고</a></li>
+									<li>
+										<a href="#" class="--lh">기타 서비스</a>
+										<ul class="depth3">
+											<li><a href="#" class="--lh">피해 사례 상담센터</a></li>
+											<li><a href="#" class="--lh">동물사체수거</a></li>
+											<li><a href="#" class="--lh">동물 전문 상담</a></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<li>
+								<a href="#" class="--lh">드론출동</a>
+								<ul class="depth2">
+									<li><a href="#" class="--lh">SOS 드론출동</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#" class="--lh">케어서비스</a>
+								<ul class="depth2">
+									<li>
+										<a href="#" class="--lh">반려동물 호텔링</a>
+										<ul class="depth3">
+											<li><a href="#" class="--lh">서울</a></li>
+											<li><a href="#" class="--lh">인천</a></li>
+											<li><a href="#" class="--lh">경기</a></li>
+											<li><a href="#" class="--lh">강원</a></li>
+											<li><a href="#" class="--lh">충청</a></li>
+											<li><a href="#" class="--lh">전라</a></li>
+											<li><a href="#" class="--lh">경상</a></li>
+										</ul>
+									</li>
+									<li><a href="#" class="--lh">방역·소독</a></li>
+									<li><a href="#" class="--lh">반려동물 훈련소</a></li>
+									<li><a href="#" class="--lh">중고용품</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#" class="--lh">교육·파트너</a>
+								<ul class="depth2">
+									<li>
+										<a href="#" class="--lh">반려동물 자격증</a>
+										<ul class="depth3">
+											<li><a href="#" class="--lh">자격증 과정 안내</a></li>
+											<li><a href="#" class="--lh">자료실</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="#" class="--lh">출장 강의</a>
+										<ul class="depth3">
+											<li><a href="#" class="--lh">강의 소개</a></li>
+											<li><a href="#" class="--lh">강의 신청</a></li>
+										</ul>
+									</li>
+									<li><a href="#" class="--lh">지부개설 문의</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#" class="--lh">인재채용</a>
+								<ul class="depth2">
+									<li><a href="#" class="--lh">인재채용</a></li>
+								</ul>
+							</li>
+						</ul>
+					</nav>
+
+					<div class="util">
+						<a href="#" class="btn_login" title="로그인">
+							<span class="material-symbols-rounded" aria-hidden="true">login</span>
+							<span class="blind">로그인</span>
+						</a>
+						<a href="#" class="btn_join" title="회원가입">
+							<span class="material-symbols-rounded" aria-hidden="true">how_to_reg</span>
+							<span class="blind">회원가입</span>
+						</a>
+						<a href="https://pf.kakao.com/_VWxixoxj/chat" target="_blank" rel="noopener" class="btn_talk --lh">
+							<span class="material-symbols-rounded" aria-hidden="true">forum</span>
+							<span>24시간 상담톡</span>
+						</a>
+						<button type="button" class="btn_menu" aria-expanded="false" aria-controls="mGnb">
+							<span class="dots" aria-hidden="true">
+								<span></span>
+								<span></span>
+								<span></span>
+							</span>
+							<span class="blind">전체메뉴 열기</span>
+						</button>
+					</div>
+				</div>
+
+				<!-- PC 메뉴 패널 -->
+				<div class="gnb_bg">
+					<div class="inner">
+						<div class="gnb_intro">
+							<strong class="--lh">한국 동물보육원<em>연합회</em></strong>
+							<p>동물 구조 · 보호 · 입양 · 탐정 <br class="--br-pc" />반려동물 자격증까지 함께합니다.</p>
+							<img src="./img/common/symbol_p.svg" alt="" aria-hidden="true" />
+						</div>
+					</div>
+				</div>
+				<div class="gnb_dim"></div>
+
+				<!-- 모바일 메뉴 -->
+				<div class="m_gnb" id="mGnb">
+					<div class="m_gnb_inner"></div>
+					<div class="m_util">
+						<a href="#" class="--lh">로그인</a>
+						<a href="#" class="--lh">회원가입</a>
+					</div>
+				</div>
+			</header>
+			<!-- 헤더 E -->
+
+			<!-- 메인 S -->
+			<main id="container">
+				<!-- 메인 비주얼 S -->
+				<section class="main_visual">
+					<div class="swiper mv_swiper">
+						<ul class="swiper-wrapper">
+							<li class="swiper-slide mv_slide_01">
+								<div class="img_box">
+									<img src="./img/main/visual/1.jpg" alt="사람과 함께 뛰어노는 보더콜리" />
+								</div>
+								<div class="mv_con">
+									<div class="mv_txt">
+										<h2 class="mv_tit --lh">
+											<span class="line"><span>책임있는 보호의 시작</span></span>
+											<span class="line"><span>구조부터 돌봄까지</span></span>
+										</h2>
+
+										<p class="mv_desc">전국 77개 지부의 활동가들이 위기동물을 구조·보호하고 <br class="--br-pc" />새로운 가족을 만날 때까지 곁을 지킵니다.</p>
+
+										<a href="#" class="mv_btn --lh">
+											<span>입소·입양 바로가기</span>
+											<span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+										</a>
+									</div>
+								</div>
+							</li>
+							<li class="swiper-slide mv_slide_02">
+								<div class="img_box">
+									<img src="./img/main/visual/2.jpg" alt="테니스공을 물고 뛰는 웰시코기" />
+								</div>
+								<div class="mv_con">
+									<div class="mv_txt">
+										<h2 class="mv_tit --lh">
+											<span class="line"><span>새 가족을 기다리는</span></span>
+											<span class="line"><span>아이들을 만나보세요</span></span>
+										</h2>
+
+										<p class="mv_desc">보호 중인 아이들은 모두 무료로 입양할 수 있어요. <br class="--br-pc" />입양 후에도 동물보육원이 함께합니다.</p>
+
+										<a href="#" class="mv_btn --lh">
+											<span>입양 동물 보기</span>
+											<span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+										</a>
+									</div>
+								</div>
+							</li>
+							<li class="swiper-slide mv_slide_03">
+								<div class="img_box">
+									<img src="./img/main/visual/3.jpg" alt="보호자에게 안겨 웃고 있는 저먼 셰퍼드" />
+								</div>
+								<div class="mv_con">
+									<div class="mv_txt">
+										<h2 class="mv_tit --lh">
+											<span class="line"><span>위기의 순간,</span></span>
+											<span class="line"><span>가장 먼저 달려갑니다</span></span>
+										</h2>
+
+										<p class="mv_desc">24시간 동물 구조부터 드론을 활용한 <br class="--br-pc" />실종동물 수색까지 전문 출동팀이 현장으로 향합니다.</p>
+
+										<a href="#" class="mv_btn --lh">
+											<span>동물출동 알아보기</span>
+											<span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+										</a>
+									</div>
+								</div>
+							</li>
+						</ul>
+
+						<div class="mv_ctrl">
+							<div class="mv_num --lh">
+								<span class="current">01</span>
+								<span class="mv_progress"><span></span></span>
+								<span class="total">03</span>
+							</div>
+							<div class="mv_btns">
+								<button type="button" class="btn_prev">
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+									<span class="blind">이전 슬라이드</span>
+								</button>
+								<button type="button" class="btn_play">
+									<span class="material-symbols-rounded" aria-hidden="true">pause</span>
+									<span class="blind">자동재생 정지</span>
+								</button>
+								<button type="button" class="btn_next">
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+									<span class="blind">다음 슬라이드</span>
+								</button>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!-- 메인 비주얼 E -->
+
+				<!-- 전국 지부 S -->
+				<section class="sec sec_branch">
+					<div class="inner">
+						<div class="branch_top">
+							<div class="tit">
+								<h2 class="subject --lh">가까운 지부를 찾아보세요</h2>
+								<p class="desc">지역을 선택하면 가까운 지부의 <br class="--br-pc" />연락처를 바로 확인할 수 있어요.</p>
+							</div>
+
+							<ul class="branch_count">
+								<li>
+									<strong class="--lh"><span class="count" data-count="77">0</span>개</strong>
+									<span class="--lh">전국 지부</span>
+								</li>
+								<li>
+									<strong class="--lh"><span class="count" data-count="16">0</span>곳</strong>
+									<span class="--lh">운영 지역</span>
+								</li>
+								<li>
+									<strong class="--lh"><span class="count" data-count="24">0</span>h</strong>
+									<span class="--lh">상담톡 운영</span>
+								</li>
+							</ul>
+						</div>
+
+						<div class="branch_con">
+							<div class="map_area">
+								<div class="map_box"></div>
+								<div class="map_pins"></div>
+							</div>
+
+							<div class="branch_panel">
+								<div class="swiper region_swiper">
+									<ul class="swiper-wrapper region_tab" role="tablist">
+										<li class="swiper-slide"><button type="button" role="tab" data-region="seoul" class="is-active --lh">서울</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="incheon" class="--lh">인천</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="gyeonggi" class="--lh">경기</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="gangwon" class="--lh">강원</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="daejeon" class="--lh">대전·세종</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="chungbuk" class="--lh">충북</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="chungnam" class="--lh">충남</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="gwangju" class="--lh">광주</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="jeonbuk" class="--lh">전북</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="jeonnam" class="--lh">전남</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="daegu" class="--lh">대구</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="gyeongbuk" class="--lh">경북</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="busan" class="--lh">부산</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="ulsan" class="--lh">울산</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="gyeongnam" class="--lh">경남</button></li>
+										<li class="swiper-slide"><button type="button" role="tab" data-region="jeju" class="--lh">제주</button></li>
+									</ul>
+								</div>
+
+								<div class="branch_list">
+									<div class="list_head --lh">
+										<strong class="region_name">서울</strong>
+										<span class="region_total">0곳</span>
+									</div>
+									<ul class="list_body"></ul>
+								</div>
+
+								<div class="branch_cta">
+									<a href="https://pf.kakao.com/_VWxixoxj/chat" target="_blank" rel="noopener" class="btn_talk --lh">
+										<span class="material-symbols-rounded" aria-hidden="true">forum</span>
+										<span>24시간 상담톡</span>
+									</a>
+									<a href="tel:070-4221-0091" class="btn_call --lh">
+										<span class="material-symbols-rounded" aria-hidden="true">call</span>
+										<span>070-4221-0091</span>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!-- 전국 지부 E -->
+
+				<!-- 입양 동물 S -->
+				<section class="sec sec_adopt">
+					<img src="./img/common/symbol_p.svg" class="deco_symbol --right" alt="" aria-hidden="true" />
+
+					<div class="inner">
+						<div class="sec_head">
+							<div class="tit">
+								<h2 class="subject --lh">새 가족을 기다려요</h2>
+								<p class="desc">구조된 아이들이 따뜻한 가족을 기다리고 있어요. <br class="--br-pc" />모든 입양은 무료로 진행됩니다.</p>
+							</div>
+
+							<a href="#" class="btn_more --lh">
+								<span>입양 동물 전체보기</span>
+								<span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+							</a>
+						</div>
+
+						<div class="swiper adopt_swiper">
+							<ul class="swiper-wrapper">
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/무료입양-포유류/8/42041/" target="_blank" rel="noopener" class="adopt_card">
+										<div class="img_box">
+											<img src="./img/main/adopt/1.jpg" alt="코숏·아메숏 믹스 메모" />
+											<span class="badge --lh">입양대기</span>
+										</div>
+										<div class="info">
+											<strong class="name --lh">메모</strong>
+											<dl class="--lh">
+												<dt>품종</dt>
+												<dd>코숏·아메숏 믹스</dd>
+												<dt>성별</dt>
+												<dd>여아</dd>
+												<dt>나이</dt>
+												<dd>4개월</dd>
+												<dt>보호</dt>
+												<dd>부천지부</dd>
+											</dl>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/무료입양-포유류/8/42040/" target="_blank" rel="noopener" class="adopt_card">
+										<div class="img_box">
+											<img src="./img/main/adopt/2.jpg" alt="코숏·아메숏 믹스 메로" />
+											<span class="badge --lh">입양대기</span>
+										</div>
+										<div class="info">
+											<strong class="name --lh">메로</strong>
+											<dl class="--lh">
+												<dt>품종</dt>
+												<dd>코숏·아메숏 믹스</dd>
+												<dt>성별</dt>
+												<dd>남아</dd>
+												<dt>나이</dt>
+												<dd>4개월</dd>
+												<dt>보호</dt>
+												<dd>부천지부</dd>
+											</dl>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/무료입양-포유류/8/42039/" target="_blank" rel="noopener" class="adopt_card">
+										<div class="img_box">
+											<img src="./img/main/adopt/3.jpg" alt="코숏·아메숏 믹스 네오" />
+											<span class="badge --lh">입양대기</span>
+										</div>
+										<div class="info">
+											<strong class="name --lh">네오</strong>
+											<dl class="--lh">
+												<dt>품종</dt>
+												<dd>코숏·아메숏 믹스</dd>
+												<dt>성별</dt>
+												<dd>여아</dd>
+												<dt>나이</dt>
+												<dd>4개월</dd>
+												<dt>보호</dt>
+												<dd>부천지부</dd>
+											</dl>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/무료입양-포유류/8/42038/" target="_blank" rel="noopener" class="adopt_card">
+										<div class="img_box">
+											<img src="./img/main/adopt/4.jpg" alt="코숏·아메숏 믹스 누리" />
+											<span class="badge --lh">입양대기</span>
+										</div>
+										<div class="info">
+											<strong class="name --lh">누리</strong>
+											<dl class="--lh">
+												<dt>품종</dt>
+												<dd>코숏·아메숏 믹스</dd>
+												<dt>성별</dt>
+												<dd>남아</dd>
+												<dt>나이</dt>
+												<dd>4개월</dd>
+												<dt>보호</dt>
+												<dd>부천지부</dd>
+											</dl>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/무료입양-포유류/8/42036/" target="_blank" rel="noopener" class="adopt_card">
+										<div class="img_box">
+											<img src="./img/main/adopt/5.jpg" alt="말티즈 봄이" />
+											<span class="badge --lh">입양대기</span>
+										</div>
+										<div class="info">
+											<strong class="name --lh">봄이</strong>
+											<dl class="--lh">
+												<dt>품종</dt>
+												<dd>말티즈</dd>
+												<dt>성별</dt>
+												<dd>여아</dd>
+												<dt>나이</dt>
+												<dd>2016년생</dd>
+												<dt>보호</dt>
+												<dd>평택지부</dd>
+											</dl>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/무료입양-포유류/8/42035/" target="_blank" rel="noopener" class="adopt_card">
+										<div class="img_box">
+											<img src="./img/main/adopt/6.jpg" alt="네발가락고슴도치 따꼼이" />
+											<span class="badge --lh">입양대기</span>
+										</div>
+										<div class="info">
+											<strong class="name --lh">따꼼이</strong>
+											<dl class="--lh">
+												<dt>품종</dt>
+												<dd>네발가락고슴도치</dd>
+												<dt>성별</dt>
+												<dd>미기재</dd>
+												<dt>나이</dt>
+												<dd>2025년생</dd>
+												<dt>보호</dt>
+												<dd>부천지부</dd>
+											</dl>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/무료입양-포유류/8/42006/" target="_blank" rel="noopener" class="adopt_card">
+										<div class="img_box">
+											<img src="./img/main/adopt/7.jpg" alt="코숏·아메숏 믹스 아기고양이 4총사" />
+											<span class="badge --lh">입양대기</span>
+										</div>
+										<div class="info">
+											<strong class="name --lh">아기고양이 4총사</strong>
+											<dl class="--lh">
+												<dt>품종</dt>
+												<dd>코숏·아메숏 믹스</dd>
+												<dt>성별</dt>
+												<dd>남아 2 · 여아 2</dd>
+												<dt>나이</dt>
+												<dd>4개월</dd>
+												<dt>보호</dt>
+												<dd>부천지부</dd>
+											</dl>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/무료입양-포유류/8/42005/" target="_blank" rel="noopener" class="adopt_card">
+										<div class="img_box">
+											<img src="./img/main/adopt/8.jpg" alt="코리안숏헤어 후추" />
+											<span class="badge --lh">입양대기</span>
+										</div>
+										<div class="info">
+											<strong class="name --lh">후추</strong>
+											<dl class="--lh">
+												<dt>품종</dt>
+												<dd>코리안숏헤어</dd>
+												<dt>성별</dt>
+												<dd>남아</dd>
+												<dt>나이</dt>
+												<dd>5살</dd>
+												<dt>보호</dt>
+												<dd>부천지부</dd>
+											</dl>
+										</div>
+									</a>
+								</li>
+							</ul>
+						</div>
+
+						<div class="swiper_ctrl">
+							<div class="swiper_nav">
+								<button type="button" class="btn_prev">
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+									<span class="blind">이전</span>
+								</button>
+								<button type="button" class="btn_next">
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+									<span class="blind">다음</span>
+								</button>
+							</div>
+							<div class="swiper_bar"></div>
+						</div>
+					</div>
+				</section>
+				<!-- 입양 동물 E -->
+
+				<!-- 서비스 안내 S -->
+				<section class="sec sec_service">
+					<img src="./img/common/symbol_p.svg" class="deco_symbol --left" alt="" aria-hidden="true" />
+
+					<div class="inner">
+						<div class="service_wrap">
+							<div class="tit">
+								<h2 class="subject --lh">동물보육원 서비스</h2>
+								<p class="desc">입소부터 입양, 실종동물 찾기까지 <br class="--br-pc" />필요한 서비스를 한눈에 확인하세요.</p>
+							</div>
+
+							<ul class="service_list">
+								<li>
+									<a href="#">
+										<span class="material-symbols-rounded ico" aria-hidden="true">home_work</span>
+										<strong class="--lh">동물 입소 · 증여</strong>
+										<p>더 이상 키울 수 없는 반려동물을 안전하게 보호합니다.</p>
+										<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_forward</span>
+									</a>
+								</li>
+								<li>
+									<a href="#">
+										<span class="material-symbols-rounded ico" aria-hidden="true">pets</span>
+										<strong class="--lh">보호동물 입양</strong>
+										<p>구조·보호 중인 아이들의 새 가족이 되어주세요.</p>
+										<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_forward</span>
+									</a>
+								</li>
+								<li>
+									<a href="#">
+										<span class="material-symbols-rounded ico" aria-hidden="true">badge</span>
+										<strong class="--lh">동물 등록 조회</strong>
+										<p>동물식별번호로 등록 정보를 간편하게 조회합니다.</p>
+										<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_forward</span>
+									</a>
+								</li>
+								<li>
+									<a href="#">
+										<span class="material-symbols-rounded ico" aria-hidden="true">hotel</span>
+										<strong class="--lh">반려동물 호텔링</strong>
+										<p>여행·출장 중에도 전국 지부에서 안심하고 맡기세요.</p>
+										<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_forward</span>
+									</a>
+								</li>
+								<li>
+									<a href="#">
+										<span class="material-symbols-rounded ico" aria-hidden="true">travel_explore</span>
+										<strong class="--lh">실종동물 제보</strong>
+										<p>잃어버린 아이를 찾는 실종동물 탐정이 함께합니다.</p>
+										<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_forward</span>
+									</a>
+								</li>
+								<li>
+									<a href="#">
+										<span class="material-symbols-rounded ico" aria-hidden="true">local_florist</span>
+										<strong class="--lh">동물 사체 수거</strong>
+										<p>떠나간 아이의 마지막 길을 정성껏 배웅합니다.</p>
+										<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_forward</span>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</section>
+				<!-- 서비스 안내 E -->
+
+				<!-- 활동 기록 S -->
+				<section class="sec sec_story">
+					<img src="./img/common/symbol_p.svg" class="deco_symbol --right" alt="" aria-hidden="true" />
+
+					<div class="inner">
+						<div class="sec_head">
+							<div class="tit">
+								<h2 class="subject --lh">구조와 발견의 기록</h2>
+								<p class="desc">동물보육원의 구조 · 탐정팀이 함께한 <br class="--br-pc" />생명을 향한 이야기들을 소개합니다.</p>
+							</div>
+						</div>
+
+						<div class="swiper story_swiper">
+							<ul class="swiper-wrapper">
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/활동-소식/20/42032/" target="_blank" rel="noopener" class="story_card">
+										<div class="img_box">
+											<img src="./img/main/story/1.jpg" alt="입양 후 일상을 보내는 보리" />
+										</div>
+										<div class="txt">
+											<span class="cate --lh">평택지부</span>
+											<strong class="--lh">보리의 행복한 입양 후 일상 이야기</strong>
+											<span class="date --lh">2026.12.01</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/활동-소식/20/42027/" target="_blank" rel="noopener" class="story_card">
+										<div class="img_box">
+											<img src="./img/main/story/2.jpg" alt="전주지부의 은별이" />
+										</div>
+										<div class="txt">
+											<span class="cate --lh">전주지부</span>
+											<strong class="--lh">전주지부 은별이와 평화로운 일상~</strong>
+											<span class="date --lh">2026.12.01</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/활동-소식/20/42011/" target="_blank" rel="noopener" class="story_card">
+										<div class="img_box">
+											<img src="./img/main/story/3.jpg" alt="서울본부에 도착한 후원 물품" />
+										</div>
+										<div class="txt">
+											<span class="cate --lh">서울본부</span>
+											<strong class="--lh">아이들 돌봄에 꼭 필요한 후원 물품이 도착했어요!</strong>
+											<span class="date --lh">2026.12.01</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/활동-소식/20/41976/" target="_blank" rel="noopener" class="story_card">
+										<div class="img_box">
+											<img src="./img/main/story/4.jpg" alt="입양된 말티즈 밀크" />
+										</div>
+										<div class="txt">
+											<span class="cate --lh">대전지부</span>
+											<strong class="--lh">말티즈 밀크의 입양 후기, 따뜻한 가족의 품에서 보내는 행복한 일상</strong>
+											<span class="date --lh">2026.12.01</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/활동-소식/20/41974/" target="_blank" rel="noopener" class="story_card">
+										<div class="img_box">
+											<img src="./img/main/story/5.jpg" alt="요크셔테리어 몽실이" />
+										</div>
+										<div class="txt">
+											<span class="cate --lh">인천지부</span>
+											<strong class="--lh">선생님이 세상에서 제일 좋은 요크셔테리어 몽실이</strong>
+											<span class="date --lh">2026.12.01</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/활동-소식/20/41972/" target="_blank" rel="noopener" class="story_card">
+										<div class="img_box">
+											<img src="./img/main/story/6.jpg" alt="인천지부의 로또" />
+										</div>
+										<div class="txt">
+											<span class="cate --lh">인천지부</span>
+											<strong class="--lh">낯설었던 세상이 조금씩 궁금해지는 로또의 하루</strong>
+											<span class="date --lh">2026.12.01</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/활동-소식/20/41921/" target="_blank" rel="noopener" class="story_card">
+										<div class="img_box">
+											<img src="./img/main/story/7.jpg" alt="새 가족을 기다리는 안산지부의 세 아이" />
+										</div>
+										<div class="txt">
+											<span class="cate --lh">안산지부</span>
+											<strong class="--lh">서로 다른 사연으로 찾아온 세 아이, 이제는 평생 함께할 가족을 기다립니다</strong>
+											<span class="date --lh">2026.12.01</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/활동-소식/20/41900/" target="_blank" rel="noopener" class="story_card">
+										<div class="img_box">
+											<img src="./img/main/story/8.jpg" alt="새 가족을 만난 우유" />
+										</div>
+										<div class="txt">
+											<span class="cate --lh">평택지부</span>
+											<strong class="--lh">우유가 좋은 가족을 만났어요.</strong>
+											<span class="date --lh">2026.11.30</span>
+										</div>
+									</a>
+								</li>
+								<li class="swiper-slide">
+									<a href="https://kanimal.org/article/활동-소식/20/41863/" target="_blank" rel="noopener" class="story_card">
+										<div class="img_box">
+											<img src="./img/main/story/9.jpg" alt="옥상에서 놀이 시간을 보내는 광주지부 아이들" />
+										</div>
+										<div class="txt">
+											<span class="cate --lh">광주지부</span>
+											<strong class="--lh">혼자보다 둘이 더 신나요! 우당탕탕 옥상 놀이 시간</strong>
+											<span class="date --lh">2026.11.30</span>
+										</div>
+									</a>
+								</li>
+							</ul>
+						</div>
+
+						<div class="swiper_ctrl">
+							<div class="swiper_nav">
+								<button type="button" class="btn_prev">
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+									<span class="blind">이전</span>
+								</button>
+								<button type="button" class="btn_next">
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+									<span class="blind">다음</span>
+								</button>
+							</div>
+							<div class="swiper_bar"></div>
+						</div>
+					</div>
+				</section>
+				<!-- 활동 기록 E -->
+
+				<!-- 소식 S -->
+				<section class="sec sec_news">
+					<img src="./img/common/symbol_p.svg" class="deco_symbol --left" alt="" aria-hidden="true" />
+
+					<div class="inner">
+						<div class="tit">
+							<h2 class="subject --lh">동물보육원 소식</h2>
+							<p class="desc">공지사항부터 입양 가족의 이야기까지 <br class="--br-pc" />동물보육원의 새로운 소식을 전해드려요.</p>
+						</div>
+
+						<div class="news_wrap">
+							<div class="news_box">
+								<a href="#" class="box_head">
+									<div class="txt">
+										<h3 class="--lh">공지사항</h3>
+										<p class="--lh">센터의 새로운 소식을 만나보세요.</p>
+									</div>
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_forward_ios</span>
+									<span class="blind">공지사항 더보기</span>
+								</a>
+								<ul class="news_list">
+									<li>
+										<a href="#">
+											<span class="subj --lh">2026년 연말 상담톡 운영시간 안내</span>
+											<span class="date --lh">2026.11.28</span>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<span class="subj --lh">동물식별번호 조회 시스템 점검 안내</span>
+											<span class="date --lh">2026.11.20</span>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<span class="subj --lh">반려동물 자격증 12월 과정 모집</span>
+											<span class="date --lh">2026.11.14</span>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<span class="subj --lh">신규 지부 개설 안내 (경기 남부권)</span>
+											<span class="date --lh">2026.11.03</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+
+							<div class="news_box">
+								<a href="#" class="box_head">
+									<div class="txt">
+										<h3 class="--lh">입양후기</h3>
+										<p class="--lh">새 가족을 만난 아이들의 이야기예요.</p>
+									</div>
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_forward_ios</span>
+									<span class="blind">입양후기 더보기</span>
+								</a>
+								<ul class="news_list">
+									<li>
+										<a href="#">
+											<span class="subj --lh">겁 많던 '두부'가 이제는 산책을 제일 좋아해요</span>
+											<span class="date --lh">2026.11.26</span>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<span class="subj --lh">토끼 '마루'와 함께한 첫 한 달 이야기</span>
+											<span class="date --lh">2026.11.19</span>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<span class="subj --lh">노견 입양, 망설였던 분들께 전하고 싶은 말</span>
+											<span class="date --lh">2026.11.11</span>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<span class="subj --lh">둘째 고양이 입양 후 달라진 우리 집</span>
+											<span class="date --lh">2026.11.05</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+
+							<div class="news_box">
+								<a href="#" class="box_head">
+									<div class="txt">
+										<h3 class="--lh">활동소식</h3>
+										<p class="--lh">전국 지부의 활동 소식을 전해드려요.</p>
+									</div>
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_forward_ios</span>
+									<span class="blind">활동소식 더보기</span>
+								</a>
+								<ul class="news_list">
+									<li>
+										<a href="#">
+											<span class="subj --lh">대구본부 겨울맞이 보호소 방한 작업 진행</span>
+											<span class="date --lh">2026.11.27</span>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<span class="subj --lh">지자체 협력 유기동물 예방 캠페인 참여</span>
+											<span class="date --lh">2026.11.21</span>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<span class="subj --lh">블루하트 파트너 매장 신규 협약 체결</span>
+											<span class="date --lh">2026.11.13</span>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<span class="subj --lh">초등학교 생명존중 출장 강의 후기</span>
+											<span class="date --lh">2026.11.06</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!-- 소식 E -->
+
+				<!-- 함께해요 S -->
+				<section class="sec sec_join">
+					<img src="./img/common/symbol_p.svg" class="deco_symbol --right" alt="" aria-hidden="true" />
+
+					<div class="inner">
+						<div class="tit">
+							<h2 class="subject --lh">동물보육원과 함께해요</h2>
+							<p class="desc">교육부터 지부 개설, 채용까지 <br class="--br-pc" />동물보육원과 함께할 방법을 찾아보세요.</p>
+						</div>
+
+						<ul class="join_list">
+							<li>
+								<a href="#">
+									<div class="img_box">
+										<img src="./img/main/join/1.jpg" alt="노트북으로 자격증 과정을 공부하는 모습" />
+									</div>
+									<div class="txt">
+										<span class="cate --lh">교육</span>
+										<strong class="--lh">반려동물 자격증</strong>
+										<p class="--lh">현장 중심의 전문가 양성 과정</p>
+									</div>
+									<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_outward</span>
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<div class="img_box">
+										<img src="./img/main/join/2.jpg" alt="강의실에서 진행되는 출장 강의" />
+									</div>
+									<div class="txt">
+										<span class="cate --lh">교육</span>
+										<strong class="--lh">출장 강의</strong>
+										<p class="--lh">찾아가는 생명존중 교육</p>
+									</div>
+									<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_outward</span>
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<div class="img_box">
+										<img src="./img/main/join/3.jpg" alt="창밖으로 도시가 보이는 사무 공간" />
+									</div>
+									<div class="txt">
+										<span class="cate --lh">파트너</span>
+										<strong class="--lh">지부 개설 문의</strong>
+										<p class="--lh">우리 지역 동물보호의 거점</p>
+									</div>
+									<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_outward</span>
+								</a>
+							</li>
+							<li>
+								<a href="#">
+									<div class="img_box">
+										<img src="./img/main/join/4.jpg" alt="계약서 위에서 악수하는 모습" />
+									</div>
+									<div class="txt">
+										<span class="cate --lh">채용</span>
+										<strong class="--lh">인재채용</strong>
+										<p class="--lh">함께할 활동가를 찾습니다</p>
+									</div>
+									<span class="material-symbols-rounded arrow" aria-hidden="true">arrow_outward</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</section>
+				<!-- 함께해요 E -->
+			</main>
+			<!-- 메인 E -->
+
+			<!-- 퀵메뉴 S -->
+			<aside class="quick_menu">
+				<ul>
+					<li>
+						<a href="https://pf.kakao.com/_VWxixoxj/chat" target="_blank" rel="noopener" class="--talk">
+							<span class="material-symbols-rounded" aria-hidden="true">forum</span>
+							<span class="txt --lh">상담톡</span>
+						</a>
+					</li>
+					<li>
+						<a href="#">
+							<span class="material-symbols-rounded" aria-hidden="true">pets</span>
+							<span class="txt --lh">입양신청</span>
+						</a>
+					</li>
+					<li>
+						<a href="#">
+							<span class="material-symbols-rounded" aria-hidden="true">campaign</span>
+							<span class="txt --lh">실종제보</span>
+						</a>
+					</li>
+				</ul>
+				<button type="button" class="btn_top">
+					<span class="material-symbols-rounded" aria-hidden="true">arrow_upward</span>
+					<span class="blind">맨 위로</span>
+				</button>
+			</aside>
+			<!-- 퀵메뉴 E -->
+
+			<!-- 푸터 S -->
+			<footer id="ft">
+				<div class="inner">
+					<div class="ft_bottom">
+						<div class="ft_info">
+							<ul class="ft_menu">
+								<li><a href="#popPrivacy" data-pop-open class="--lh">개인정보처리방침</a></li>
+								<li><a href="#popTerms" data-pop-open class="--lh">이용약관</a></li>
+								<li><a href="#popGuide" data-pop-open class="--lh">이용안내</a></li>
+							</ul>
+
+							<ul class="info_list --lh">
+								<li><em>상호</em><span>유한회사 애니멀코퍼레이션</span></li>
+								<li><em>대표</em><span>이태호</span></li>
+								<li><em>주소</em><span>대구광역시 달서구 송현동길 25 2층 201호</span></li>
+								<li><em>이메일</em><a href="mailto:anicorp@kanimal.org">anicorp@kanimal.org</a></li>
+								<li><em>사업자등록번호</em><span>865-87-02008</span></li>
+								<li><em>통신판매업 신고</em><span>제 2025-대구달서-1073 호</span></li>
+							</ul>
+							<p class="copy --lh">COPYRIGHT &copy; 2026 한국 동물보육원 연합회. All rights reserved.</p>
+						</div>
+
+						<div class="ft_side">
+							<div class="ft_cs">
+								<a href="tel:070-4221-0091" class="tel --lh">070-4221-0091</a>
+								<p class="time --lh">평일 AM 10:00 – PM 7:00 · 상담톡 24시간</p>
+							</div>
+
+							<div class="ft_util">
+								<ul class="ft_sns">
+									<li>
+										<a href="https://pf.kakao.com/_VWxixoxj/chat" target="_blank" rel="noopener" class="--kakao">
+											<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c-5.24 0-9.5 3.32-9.5 7.42 0 2.62 1.74 4.92 4.37 6.24l-.98 3.6c-.08.3.26.54.52.37l4.27-2.82c.43.04.87.06 1.32.06 5.24 0 9.5-3.32 9.5-7.42S17.24 3.5 12 3.5z" /></svg>
+											<span class="blind">카카오톡 상담</span>
+										</a>
+									</li>
+									<li>
+										<a href="https://www.instagram.com/animalcorpcom/" target="_blank" rel="noopener" class="--insta">
+											<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 2.5h9a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5v-9a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v9a3 3 0 0 0 3 3h9a3 3 0 0 0 3-3v-9a3 3 0 0 0-3-3h-9zM12 7.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm5.25-3.25a1 1 0 1 1 0 2 1 1 0 0 1 0-2z" /></svg>
+											<span class="blind">인스타그램</span>
+										</a>
+									</li>
+									<li>
+										<a href="https://www.youtube.com/@k-animalorg" target="_blank" rel="noopener" class="--youtube">
+											<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.27 5 12 5 12 5s-6.27 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2C2 8.78 2 12 2 12s0 3.22.4 4.8a2.5 2.5 0 0 0 1.76 1.77C5.73 19 12 19 12 19s6.27 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77C22 15.22 22 12 22 12s0-3.22-.4-4.8zM10 15.2V8.8l5.5 3.2-5.5 3.2z" /></svg>
+											<span class="blind">유튜브</span>
+										</a>
+									</li>
+									<li>
+										<a href="https://blog.naver.com/animalcorp" target="_blank" rel="noopener" class="--blog">
+											<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M6 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-3.6L12 21l-2.4-3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zM8 6.5h1.6v7H8zM12 8.8a2.4 2.4 0 1 1 0 4.8a2.4 2.4 0 1 1 0-4.8zM12 10.1a1.1 1.1 0 1 1 0 2.2a1.1 1.1 0 1 1 0-2.2z" /></svg>
+											<span class="blind">네이버 블로그</span>
+										</a>
+									</li>
+								</ul>
+
+								<button type="button" class="ft_top">
+									<span class="material-symbols-rounded" aria-hidden="true">arrow_upward</span>
+									<span class="blind">맨 위로</span>
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+			<!-- 푸터 E -->
+
+			<!-- 약관 팝업 S -->
+			<div class="policy_pop" id="popPrivacy" role="dialog" aria-modal="true" aria-labelledby="popPrivacyTit">
+				<div class="policy_dim" data-pop-close></div>
+				<div class="policy_box">
+					<div class="policy_head">
+						<h2 id="popPrivacyTit" class="--lh">개인정보처리방침</h2>
+						<button type="button" class="policy_close" data-pop-close>
+							<span class="material-symbols-rounded" aria-hidden="true">close</span>
+							<span class="blind">닫기</span>
+						</button>
+					</div>
+
+					<div class="policy_body">
+						<p class="lead">한국 동물보육원 연합회(유한회사 애니멀코퍼레이션, 이하 "연합회")는 「개인정보 보호법」 등 관련 법령을 지키며, 입소·입양 상담과 서비스 신청을 위해 이용자가 남긴 개인정보를 소중히 다룹니다.</p>
+
+						<h3 class="--lh">1. 개인정보의 처리 목적</h3>
+						<p>연합회는 다음 목적을 위해서만 개인정보를 처리하며, 목적이 바뀌는 경우 미리 동의를 받습니다.</p>
+						<ul>
+							<li>입소 · 입양 · 구조 상담 접수 및 회신</li>
+							<li>입양 심사 및 입양 후 사후 관리</li>
+							<li>실종동물 제보 및 학대 신고 처리</li>
+							<li>교육 · 강의 신청 접수 및 안내</li>
+						</ul>
+
+						<h3 class="--lh">2. 처리하는 개인정보 항목</h3>
+						<table class="--lh">
+							<tbody>
+								<tr>
+									<th scope="row">필수 항목</th>
+									<td>이름, 연락처</td>
+								</tr>
+								<tr>
+									<th scope="row">선택 항목</th>
+									<td>주소, 이메일, 반려동물 정보</td>
+								</tr>
+								<tr>
+									<th scope="row">자동 수집 항목</th>
+									<td>접속 일시, 접속 IP 주소, 쿠키</td>
+								</tr>
+							</tbody>
+						</table>
+
+						<h3 class="--lh">3. 개인정보의 보유 및 이용 기간</h3>
+						<p>개인정보는 처리 목적이 달성되면 지체 없이 파기합니다. 다만 관계 법령에 따라 보존해야 하는 정보는 아래 기간 동안 보관합니다.</p>
+						<ul>
+							<li>계약 또는 청약철회 등에 관한 기록: 5년</li>
+							<li>소비자의 불만 또는 분쟁 처리에 관한 기록: 3년</li>
+							<li>웹사이트 방문 기록: 3개월</li>
+						</ul>
+
+						<h3 class="--lh">4. 개인정보의 제3자 제공</h3>
+						<p>연합회는 이용자의 개인정보를 외부에 제공하지 않습니다. 다만 이용자가 미리 동의한 경우나 법령에 따라 요청이 있는 경우는 예외로 합니다.</p>
+
+						<h3 class="--lh">5. 개인정보의 파기 절차 및 방법</h3>
+						<p>전자적 파일은 복구할 수 없는 방법으로 삭제하고, 종이 문서는 분쇄하거나 소각합니다.</p>
+
+						<h3 class="--lh">6. 정보주체의 권리</h3>
+						<p>이용자는 언제든지 개인정보의 열람, 정정, 삭제, 처리 정지를 요구할 수 있으며, 연합회는 지체 없이 조치합니다.</p>
+
+						<h3 class="--lh">7. 개인정보 보호책임자</h3>
+						<table class="--lh">
+							<tbody>
+								<tr>
+									<th scope="row">책임자</th>
+									<td>유한회사 애니멀코퍼레이션</td>
+								</tr>
+								<tr>
+									<th scope="row">연락처</th>
+									<td>070-4221-0091</td>
+								</tr>
+								<tr>
+									<th scope="row">이메일</th>
+									<td>anicorp@kanimal.org</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+
+					<div class="policy_foot">
+						<button type="button" class="policy_confirm" data-pop-close>확인</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="policy_pop" id="popTerms" role="dialog" aria-modal="true" aria-labelledby="popTermsTit">
+				<div class="policy_dim" data-pop-close></div>
+				<div class="policy_box">
+					<div class="policy_head">
+						<h2 id="popTermsTit" class="--lh">이용약관</h2>
+						<button type="button" class="policy_close" data-pop-close>
+							<span class="material-symbols-rounded" aria-hidden="true">close</span>
+							<span class="blind">닫기</span>
+						</button>
+					</div>
+
+					<div class="policy_body">
+						<h3 class="--lh">제1조 (목적)</h3>
+						<p>이 약관은 한국 동물보육원 연합회(이하 "연합회")가 운영하는 홈페이지에서 제공하는 서비스의 이용 조건과 절차, 이용자와 연합회의 권리 · 의무를 정하는 것을 목적으로 합니다.</p>
+
+						<h3 class="--lh">제2조 (용어의 정의)</h3>
+						<ul>
+							<li>"서비스"란 연합회가 홈페이지를 통해 제공하는 입소 · 입양 상담, 실종동물 제보, 교육 신청 등을 말합니다.</li>
+							<li>"이용자"란 홈페이지에 접속해 이 약관에 따라 서비스를 이용하는 사람을 말합니다.</li>
+							<li>"회원"이란 연합회에 개인정보를 제공하고 회원으로 등록한 이용자를 말합니다.</li>
+						</ul>
+
+						<h3 class="--lh">제3조 (약관의 효력 및 변경)</h3>
+						<p>이 약관은 홈페이지에 게시함으로써 효력이 생깁니다. 연합회는 관련 법령을 위반하지 않는 범위에서 약관을 변경할 수 있으며, 변경 시 적용일 7일 전부터 공지합니다.</p>
+
+						<h3 class="--lh">제4조 (서비스의 제공)</h3>
+						<ul>
+							<li>위기동물 입소 및 보호동물 입양 상담 · 신청</li>
+							<li>동물 구조, 실종동물 탐정, 드론출동 서비스 안내</li>
+							<li>반려동물 자격증 과정 및 출장 강의 신청</li>
+							<li>그 밖에 연합회가 정하는 서비스</li>
+						</ul>
+
+						<h3 class="--lh">제5조 (이용자의 의무)</h3>
+						<ul>
+							<li>신청 시 사실과 다른 정보를 등록하지 않습니다.</li>
+							<li>다른 사람의 정보를 도용하지 않습니다.</li>
+							<li>게시물로 타인의 권리를 침해하지 않습니다.</li>
+							<li>동물 학대 등 공익에 반하는 행위를 하지 않습니다.</li>
+						</ul>
+
+						<h3 class="--lh">제6조 (입양에 관한 특칙)</h3>
+						<p>입양은 연합회의 입양 심사 기준에 따라 진행됩니다. 입양 후 학대나 유기가 확인되면 입양이 취소될 수 있으며, 연합회는 해당 동물을 다시 보호할 수 있습니다.</p>
+
+						<h3 class="--lh">제7조 (면책)</h3>
+						<p>연합회는 천재지변 등 불가항력으로 서비스를 제공할 수 없는 경우 책임을 지지 않습니다.</p>
+					</div>
+
+					<div class="policy_foot">
+						<button type="button" class="policy_confirm" data-pop-close>확인</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="policy_pop" id="popGuide" role="dialog" aria-modal="true" aria-labelledby="popGuideTit">
+				<div class="policy_dim" data-pop-close></div>
+				<div class="policy_box">
+					<div class="policy_head">
+						<h2 id="popGuideTit" class="--lh">이용안내</h2>
+						<button type="button" class="policy_close" data-pop-close>
+							<span class="material-symbols-rounded" aria-hidden="true">close</span>
+							<span class="blind">닫기</span>
+						</button>
+					</div>
+
+					<div class="policy_body">
+						<p class="lead">한국 동물보육원 연합회 홈페이지와 상담 이용 방법을 안내합니다.</p>
+
+						<h3 class="--lh">1. 상담 안내</h3>
+						<table class="--lh">
+							<tbody>
+								<tr>
+									<th scope="row">대표전화</th>
+									<td>070-4221-0091</td>
+								</tr>
+								<tr>
+									<th scope="row">운영시간</th>
+									<td>평일 AM 10:00 – PM 7:00</td>
+								</tr>
+								<tr>
+									<th scope="row">상담톡</th>
+									<td>카카오톡 채널 24시간 운영</td>
+								</tr>
+							</tbody>
+						</table>
+
+						<h3 class="--lh">2. 입소 신청 절차</h3>
+						<ol>
+							<li>상담 신청 (전화 또는 상담톡)</li>
+							<li>가까운 지부 방문 상담</li>
+							<li>입소 확정 및 보호 시작</li>
+						</ol>
+
+						<h3 class="--lh">3. 입양 절차</h3>
+						<ol>
+							<li>입양 동물 확인 및 입양 신청서 작성</li>
+							<li>입양 심사 및 상담</li>
+							<li>입양 확정 및 인계</li>
+							<li>입양 후 사후 관리</li>
+						</ol>
+
+						<h3 class="--lh">4. 유의사항</h3>
+						<ul>
+							<li>지부별 운영 시간과 상담 방식은 다를 수 있습니다.</li>
+							<li>입양 동물 정보는 실시간으로 바뀔 수 있으니 상담 전 확인해 주세요.</li>
+							<li>긴급 구조가 필요한 경우 상담톡으로 먼저 연락해 주세요.</li>
+						</ul>
+					</div>
+
+					<div class="policy_foot">
+						<button type="button" class="policy_confirm" data-pop-close>확인</button>
+					</div>
+				</div>
+			</div>
+			<!-- 약관 팝업 E -->
+
+			<!-- 준비중 팝업 S -->
+			<div class="policy_pop ready_pop" id="popReady" role="dialog" aria-modal="true" aria-labelledby="popReadyTit">
+				<div class="policy_dim" data-pop-close></div>
+				<div class="ready_box">
+					<h2 id="popReadyTit" class="--lh">페이지 준비중입니다.</h2>
+					<p>보다 나은 서비스를 위해 페이지를 준비하고 있습니다.</p>
+					<button type="button" class="policy_confirm" data-pop-close>확인</button>
+				</div>
+			</div>
+			<!-- 준비중 팝업 E -->
+		</div>
+	</body>
+</html>

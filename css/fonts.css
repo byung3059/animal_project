@@ -1,0 +1,6 @@
+@import url("../lib/fonts/pretendard/pretendard.css");
+@import url("../lib/fonts/paperlogy/paperlogy.css");
+@import url("../lib/fonts/material-symbols/material-symbols.css");
+.--paper {
+	font-family: "Paperlogy";
+}
